@@ -41,6 +41,7 @@ class _CadastroScreenState extends State<CadastroScreen> {
   }
 
   Future<void> _cadastrar() async {
+    debugPrint('Entrou aqui');
     final email = _emailController.text.trim();
     final senha = _senhaController.text;
     final confirmacao = _confirmacaoController.text;

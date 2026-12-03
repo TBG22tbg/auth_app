@@ -41,46 +41,44 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyC_X0hvA4_4b_lmzxSHgJtnuLdWX4ugHGQ',
-    appId: '1:767825999805:web:3799b804de4a4ccc8fc4d4',
-    messagingSenderId: '767825999805',
-    projectId: 'authapp-e7f46',
-    authDomain: 'authapp-e7f46.firebaseapp.com',
-    storageBucket: 'authapp-e7f46.firebasestorage.app',
+    apiKey: 'AIzaSyCU6Gm_ArrROz2biy5F6XHNcwZdzBtMiS4',
+    appId: '1:364536217817:web:18d245da5eebf20152bec8',
+    messagingSenderId: '364536217817',
+    projectId: 'authapp-1fb58',
+    authDomain: 'authapp-1fb58.firebaseapp.com',
+    storageBucket: 'authapp-1fb58.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBRoMZ7MX3g2rSiicd85K9rVjcMi2BQhIE',
-    appId: '1:767825999805:android:05f2fdccd1c32f4b8fc4d4',
-    messagingSenderId: '767825999805',
-    projectId: 'authapp-e7f46',
-    storageBucket: 'authapp-e7f46.firebasestorage.app',
+    apiKey: 'AIzaSyBLK7NTmy0a9_prki_yCqjnx7JAEt13928',
+    appId: '1:364536217817:android:6578c4e65332cf2652bec8',
+    messagingSenderId: '364536217817',
+    projectId: 'authapp-1fb58',
+    storageBucket: 'authapp-1fb58.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyAGcno_FL2lvDHBoWSKt8oRsjAUFCjps7M',
-    appId: '1:767825999805:ios:4b352c4e9e51c31f8fc4d4',
-    messagingSenderId: '767825999805',
-    projectId: 'authapp-e7f46',
-    storageBucket: 'authapp-e7f46.firebasestorage.app',
+    apiKey: 'AIzaSyBRslzMj_S4x5IStXltEQNN2c72a4TK4aw',
+    appId: '1:364536217817:ios:a54df0b574570f8452bec8',
+    messagingSenderId: '364536217817',
+    projectId: 'authapp-1fb58',
+    storageBucket: 'authapp-1fb58.firebasestorage.app',
     iosBundleId: 'com.example.authApp',
   );
-
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyAGcno_FL2lvDHBoWSKt8oRsjAUFCjps7M',
-    appId: '1:767825999805:ios:4b352c4e9e51c31f8fc4d4',
-    messagingSenderId: '767825999805',
-    projectId: 'authapp-e7f46',
-    storageBucket: 'authapp-e7f46.firebasestorage.app',
+    apiKey: 'AIzaSyBRslzMj_S4x5IStXltEQNN2c72a4TK4aw',
+    appId: '1:364536217817:ios:a54df0b574570f8452bec8',
+    messagingSenderId: '364536217817',
+    projectId: 'authapp-1fb58',
+    storageBucket: 'authapp-1fb58.firebasestorage.app',
     iosBundleId: 'com.example.authApp',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyC_X0hvA4_4b_lmzxSHgJtnuLdWX4ugHGQ',
-    appId: '1:767825999805:web:daffb663d8edb70c8fc4d4',
-    messagingSenderId: '767825999805',
-    projectId: 'authapp-e7f46',
-    authDomain: 'authapp-e7f46.firebaseapp.com',
-    storageBucket: 'authapp-e7f46.firebasestorage.app',
+    apiKey: 'AIzaSyCU6Gm_ArrROz2biy5F6XHNcwZdzBtMiS4',
+    appId: '1:364536217817:web:afb814e2a3d425ce52bec8',
+    messagingSenderId: '364536217817',
+    projectId: 'authapp-1fb58',
+    authDomain: 'authapp-1fb58.firebaseapp.com',
+    storageBucket: 'authapp-1fb58.firebasestorage.app',
   );
 }
